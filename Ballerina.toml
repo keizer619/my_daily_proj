@@ -3,7 +3,7 @@ org = "tharik"
 name = "my_daily_proj"
 version = "0.1.0"
 title = "my-daily-proj"
-distribution = "2201.13.0-SNAPSHOT"
+distribution = "2201.12.10"
 
 [build-options]
 sticky = true
